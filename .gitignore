@@ -1,0 +1,16 @@
+.env
+
+# Python / AI artifacts
+AI/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.pyc
+
+# Node/Flutter build outputs
+**/node_modules/
+**/build/
+
+# IDE
+.idea/
+**/*.iml
